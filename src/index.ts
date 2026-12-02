@@ -1,10 +1,10 @@
 import express, { type Express, type Request, type Response } from 'express';
 import cors from 'cors';
 
-// MARK: Route Imports
+// MARK: Custom Imports
 import transactions from './features/transactions.ts';
-import { connectDbAsync } from './database/helpers.ts';
 import routeLogger from './middleware/logger.ts';
+import { connectDbAsync } from './database/helpers.ts';
 
 const app: Express = express();
 
